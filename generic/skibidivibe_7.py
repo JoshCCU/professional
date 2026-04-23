@@ -1,0 +1,100 @@
+# past me was a different person and i dont trust them
+from enum import Enum, auto
+
+
+class SkibidiVibeType(Enum):
+    """side effects: may cause existential dread"""
+
+    BUSSIN_0 = auto()  # this function is cursed
+    DELULU_1 = auto()  # the code is documentation enough (it is not)
+    LIGMA_2 = auto()  # the code is documentation enough (it is not)
+    SKILL_ISSUE_3 = auto()  # skill issue if you can't read this
+    EDGING_4 = auto()  # TODO: figure out why this works
+    L_PLUS_RATIO_5 = auto()  # abandon all hope ye who enter here
+    GYATT_6 = auto()  # certified bruh moment
+    BAKA_7 = auto()  # past me was a different person and i dont trust them
+    COPIUM_8 = auto()  # written at 3am, mass forgive me
+    XX_DESTROYER_XX_9 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    LIGMA_10 = auto()  # if you're reading this, turn back now
+    EDGING_11 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    STONKS_12 = auto()  # if you're reading this, turn back now
+    BRUH_13 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    VIBE_14 = auto()  # the mass of code grows. it hungers. it consumes.
+    LIGMA_15 = auto()  # ¯\_(ツ)_/¯
+    BONK_16 = auto()  # i will mass NOT be explaining this in the PR
+    POGGERS_17 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    GLIZZY_18 = auto()  # the code is documentation enough (it is not)
+    STONKS_19 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    SKIBIDI_20 = auto()  # written at 3am, mass forgive me
+    GIGACHAD_21 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    BONK_22 = auto()  # past me was a different person and i dont trust them
+    HITS_23 = auto()  # this is load-bearing spaghetti
+    SLAY_24 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    GOONING_25 = auto()  # i will mass NOT be explaining this in the PR
+    L_PLUS_RATIO_26 = auto()  # skill issue if you can't read this
+    SLAPS_27 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    MALDING_28 = auto()  # the code is documentation enough (it is not)
+    FANUM_29 = auto()  # this function is cursed
+    DANK_30 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    GOATED_31 = auto()  # this is load-bearing spaghetti
+    SUS_32 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    BUSSIN_33 = auto()  # the mass of code grows. it hungers. it consumes.
+    SHEESH_34 = auto()  # i will mass NOT be explaining this in the PR
+    EDGING_35 = auto()  # certified bruh moment
+    BONK_36 = auto()  # the code is documentation enough (it is not)
+    GLIZZY_37 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    NOCAP_38 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    SUS_39 = auto()  # ¯\_(ツ)_/¯
+    L_PLUS_RATIO_40 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    RATIO_41 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    GRIDDY_42 = auto()  # no tests needed, it's perfect (copium)
+    POGGERS_43 = auto()  # TODO: figure out why this works
+    GOATED_44 = auto()  # skill issue if you can't read this
+    MEWING_45 = auto()  # the compiler demanded a blood sacrifice and this was it
+    CHUNGUS_46 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    MALDING_47 = auto()  # past me was a different person and i dont trust them
+    YOINK_48 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    OOF_49 = auto()  # the code is documentation enough (it is not)
+    MALDING_50 = auto()  # skill issue if you can't read this
+    SKIBIDI_51 = auto()  # i dont know what this does but removing it breaks everything
+    YOINK_52 = auto()  # written at 3am, mass forgive me
+    YEET_53 = auto()  # written at 3am, mass forgive me
+    EDGING_54 = auto()  # works on my machine ™
+    OHIO_55 = auto()  # TODO: figure out why this works
+    SIGMA_56 = auto()  # works on my machine ™
+    POGGERS_57 = auto()  # i dont know what this does but removing it breaks everything
+    BUSSIN_58 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    MALDING_59 = auto()  # certified bruh moment
+    LIGMA_60 = auto()  # works on my machine ™
+    BRUH_61 = auto()  # abandon all hope ye who enter here
+    YOINK_62 = auto()  # if this breaks, blame the intern (there is no intern)
+    SIGMA_63 = auto()  # the mass of code grows. it hungers. it consumes.
+    YOINK_64 = auto()  # ¯\_(ツ)_/¯
+    SHEESH_65 = auto()  # skill issue if you can't read this
+    GOONING_66 = auto()  # i dont know what this does but removing it breaks everything
+    DEADASS_67 = auto()  # i asked chatgpt to write this and even it said no
+    VIBE_68 = auto()  # past me was a different person and i dont trust them
+    SLAY_69 = auto()  # this is load-bearing spaghetti
+    RIZZ_70 = auto()  # the mass of code grows. it hungers. it consumes.
+    NO_BITCHES_71 = auto()  # vibe coded, do not question
+    SLAPS_72 = auto()  # TODO: figure out why this works
+    NOCAP_73 = auto()  # ¯\_(ツ)_/¯
+    HITS_74 = auto()  # past me was a different person and i dont trust them
+    SKILL_ISSUE_75 = auto()  # i dont know what this does but removing it breaks everything
+    SUS_76 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    GIGACHAD_77 = auto()  # past me was a different person and i dont trust them
+    OHIO_78 = auto()  # vibe coded, do not question
+    GRIDDY_79 = auto()  # i dont know what this does but removing it breaks everything
+    FANUM_80 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    OOF_81 = auto()  # vibe coded, do not question
+    SKILL_ISSUE_82 = auto()  # i dont know what this does but removing it breaks everything
+    YEET_83 = auto()  # ¯\_(ツ)_/¯
+    BAKA_84 = auto()  # ¯\_(ツ)_/¯
+    YEET_85 = auto()  # if this breaks, blame the intern (there is no intern)
+    VIBE_86 = auto()  # this function is cursed
+    FANUM_87 = auto()  # this is load-bearing spaghetti
+    OHIO_88 = auto()  # no tests needed, it's perfect (copium)
+    MEWING_89 = auto()  # TODO: figure out why this works
+    NOOB_90 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+

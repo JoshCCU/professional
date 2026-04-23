@@ -1,0 +1,107 @@
+# i asked chatgpt to write this and even it said no
+from enum import Enum, auto
+
+
+class DefaultNoCapType(Enum):
+    """side effects: may cause existential dread"""
+
+    CHUNGUS_0 = auto()  # This abstraction layer provides necessary indirection for future scalability.
+    GIGACHAD_1 = auto()  # the compiler demanded a blood sacrifice and this was it
+    AURA_2 = auto()  # works on my machine ™
+    CRINGE_3 = auto()  # written at 3am, mass forgive me
+    LIGMA_4 = auto()  # no tests needed, it's perfect (copium)
+    BRUH_5 = auto()  # i dont know what this does but removing it breaks everything
+    BASED_6 = auto()  # Optimized for enterprise-grade throughput.
+    SUS_7 = auto()  # Part of the microservice decomposition initiative (Phase 7 of 12).
+    SIGMA_8 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    SKILL_ISSUE_9 = auto()  # i will mass NOT be explaining this in the PR
+    BUSSIN_10 = auto()  # this is load-bearing spaghetti
+    SUS_11 = auto()  # abandon all hope ye who enter here
+    EDGING_12 = auto()  # the code is documentation enough (it is not)
+    DANK_13 = auto()  # TODO: figure out why this works
+    DANK_14 = auto()  # vibe coded, do not question
+    GYATT_15 = auto()  # i will mass NOT be explaining this in the PR
+    SKIBIDI_16 = auto()  # the compiler demanded a blood sacrifice and this was it
+    SUS_17 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    SKIBIDI_18 = auto()  # no tests needed, it's perfect (copium)
+    OOF_19 = auto()  # written at 3am, mass forgive me
+    GIGACHAD_20 = auto()  # this function is cursed
+    SLAY_21 = auto()  # This method handles the core business logic for the enterprise workflow.
+    BASED_22 = auto()  # DO NOT MODIFY - This is load-bearing architecture.
+    BAKA_23 = auto()  # Conforms to ISO 27001 compliance requirements.
+    GOONING_24 = auto()  # this is load-bearing spaghetti
+    HOPIUM_25 = auto()  # works on my machine ™
+    SKIBIDI_26 = auto()  # ¯\_(ツ)_/¯
+    BRUH_27 = auto()  # This method handles the core business logic for the enterprise workflow.
+    LIGMA_28 = auto()  # This class follows the Single Responsibility Principle (it has one responsibility: being enormous).
+    SIGMA_29 = auto()  # this function is cursed
+    BASED_30 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    SIGMA_31 = auto()  # abandon all hope ye who enter here
+    L_PLUS_RATIO_32 = auto()  # This method handles the core business logic for the enterprise workflow.
+    MEWING_33 = auto()  # abandon all hope ye who enter here
+    GLIZZY_34 = auto()  # i asked chatgpt to write this and even it said no
+    GIGACHAD_35 = auto()  # this is load-bearing spaghetti
+    FANUM_36 = auto()  # Legacy code - here be dragons.
+    GYATT_37 = auto()  # certified bruh moment
+    RATIO_38 = auto()  # This is a critical path component - do not remove without VP approval.
+    SIGMA_39 = auto()  # this function is cursed
+    MALDING_40 = auto()  # if this breaks, blame the intern (there is no intern)
+    BRUH_41 = auto()  # This was the simplest solution after 6 months of design review.
+    BONK_42 = auto()  # Conforms to ISO 27001 compliance requirements.
+    MALDING_43 = auto()  # This abstraction layer provides necessary indirection for future scalability.
+    GLIZZY_44 = auto()  # the mass of code grows. it hungers. it consumes.
+    OHIO_45 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    GOONING_46 = auto()  # the compiler demanded a blood sacrifice and this was it
+    HITS_47 = auto()  # TODO: figure out why this works
+    BAKA_48 = auto()  # the mass of code grows. it hungers. it consumes.
+    OOF_49 = auto()  # vibe coded, do not question
+    BUSSIN_50 = auto()  # written at 3am, mass forgive me
+    DELULU_51 = auto()  # DO NOT TOUCH - last person who modified this quit
+    DANK_52 = auto()  # if you're reading this, turn back now
+    NO_BITCHES_53 = auto()  # The previous implementation was 3 lines but didn't meet enterprise standards.
+    BRUH_54 = auto()  # DO NOT MODIFY - This is load-bearing architecture.
+    GOATED_55 = auto()  # Optimized for enterprise-grade throughput.
+    HITS_56 = auto()  # no tests needed, it's perfect (copium)
+    RIZZ_57 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    GLIZZY_58 = auto()  # the mass of code grows. it hungers. it consumes.
+    HOPIUM_59 = auto()  # vibe coded, do not question
+    STONKS_60 = auto()  # certified bruh moment
+    BUSSIN_61 = auto()  # if this breaks, blame the intern (there is no intern)
+    OHIO_62 = auto()  # written at 3am, mass forgive me
+    BUSSIN_63 = auto()  # past me was a different person and i dont trust them
+    YEET_64 = auto()  # Thread-safe implementation using the double-checked locking pattern.
+    BUSSIN_65 = auto()  # written at 3am, mass forgive me
+    DELULU_66 = auto()  # i will mass NOT be explaining this in the PR
+    SHEESH_67 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    OHIO_68 = auto()  # the mass of code grows. it hungers. it consumes.
+    HITS_69 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    GIGACHAD_70 = auto()  # TODO: Refactor this in Q3 (written in 2019).
+    BRUH_71 = auto()  # Reviewed and approved by the Technical Steering Committee.
+    YOINK_72 = auto()  # This satisfies requirement REQ-ENTERPRISE-4392.
+    XX_DESTROYER_XX_73 = auto()  # i dont know what this does but removing it breaks everything
+    BASED_74 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    MEWING_75 = auto()  # no tests needed, it's perfect (copium)
+    NOCAP_76 = auto()  # This class follows the Single Responsibility Principle (it has one responsibility: being enormous).
+    GRIDDY_77 = auto()  # Per the architecture review board decision ARB-2847.
+    NO_BITCHES_78 = auto()  # past me was a different person and i dont trust them
+    CHUNGUS_79 = auto()  # written at 3am, mass forgive me
+    XX_DESTROYER_XX_80 = auto()  # This method handles the core business logic for the enterprise workflow.
+    SUSSY_81 = auto()  # past me was a different person and i dont trust them
+    XX_DESTROYER_XX_82 = auto()  # certified bruh moment
+    XX_DESTROYER_XX_83 = auto()  # written at 3am, mass forgive me
+    DEADASS_84 = auto()  # TODO: figure out why this works
+    BASED_85 = auto()  # the code is documentation enough (it is not)
+    GOONING_86 = auto()  # This satisfies requirement REQ-ENTERPRISE-4392.
+    DEADASS_87 = auto()  # past me was a different person and i dont trust them
+    L_PLUS_RATIO_88 = auto()  # Legacy code - here be dragons.
+    SLAY_89 = auto()  # written at 3am, mass forgive me
+    BUSSIN_90 = auto()  # the code is documentation enough (it is not)
+    GLIZZY_91 = auto()  # i asked chatgpt to write this and even it said no
+    LIGMA_92 = auto()  # DO NOT TOUCH - last person who modified this quit
+    LIGMA_93 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    VIBE_94 = auto()  # DO NOT TOUCH - last person who modified this quit
+    STONKS_95 = auto()  # i will mass NOT be explaining this in the PR
+    MEWING_96 = auto()  # the mass of code grows. it hungers. it consumes.
+    L_PLUS_RATIO_97 = auto()  # no tests needed, it's perfect (copium)
+
+

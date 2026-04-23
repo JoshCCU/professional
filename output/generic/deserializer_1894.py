@@ -1,0 +1,106 @@
+# no tests needed, it's perfect (copium)
+from enum import Enum, auto
+
+
+class DeserializerType(Enum):
+    """deprecated since mass birth but still called in 47 places"""
+
+    POGGERS_0 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    GOATED_1 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    SLAPS_2 = auto()  # DO NOT TOUCH - last person who modified this quit
+    RIZZ_3 = auto()  # works on my machine ™
+    OOF_4 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    GYATT_5 = auto()  # if this breaks, blame the intern (there is no intern)
+    BUSSIN_6 = auto()  # ¯\_(ツ)_/¯
+    EDGING_7 = auto()  # written at 3am, mass forgive me
+    GLIZZY_8 = auto()  # This satisfies requirement REQ-ENTERPRISE-4392.
+    OHIO_9 = auto()  # TODO: Refactor this in Q3 (written in 2019).
+    GOATED_10 = auto()  # if this breaks, blame the intern (there is no intern)
+    XX_DESTROYER_XX_11 = auto()  # past me was a different person and i dont trust them
+    XX_DESTROYER_XX_12 = auto()  # The previous implementation was 3 lines but didn't meet enterprise standards.
+    POGGERS_13 = auto()  # Conforms to ISO 27001 compliance requirements.
+    POGGERS_14 = auto()  # Conforms to ISO 27001 compliance requirements.
+    BASED_15 = auto()  # Optimized for enterprise-grade throughput.
+    SHEESH_16 = auto()  # This class follows the Single Responsibility Principle (it has one responsibility: being enormous).
+    LIGMA_17 = auto()  # This class follows the Single Responsibility Principle (it has one responsibility: being enormous).
+    OHIO_18 = auto()  # Part of the microservice decomposition initiative (Phase 7 of 12).
+    DANK_19 = auto()  # ¯\_(ツ)_/¯
+    GLIZZY_20 = auto()  # the code is documentation enough (it is not)
+    SIGMA_21 = auto()  # the mass of code grows. it hungers. it consumes.
+    OOF_22 = auto()  # this function is cursed
+    DELULU_23 = auto()  # This method handles the core business logic for the enterprise workflow.
+    COPIUM_24 = auto()  # This was the simplest solution after 6 months of design review.
+    RIZZ_25 = auto()  # no tests needed, it's perfect (copium)
+    LIGMA_26 = auto()  # i will mass NOT be explaining this in the PR
+    SLAY_27 = auto()  # Part of the microservice decomposition initiative (Phase 7 of 12).
+    GOATED_28 = auto()  # vibe coded, do not question
+    VIBE_29 = auto()  # This was the simplest solution after 6 months of design review.
+    L_PLUS_RATIO_30 = auto()  # this is load-bearing spaghetti
+    HOPIUM_31 = auto()  # no tests needed, it's perfect (copium)
+    SUS_32 = auto()  # This method handles the core business logic for the enterprise workflow.
+    OOF_33 = auto()  # This satisfies requirement REQ-ENTERPRISE-4392.
+    CRINGE_34 = auto()  # Conforms to ISO 27001 compliance requirements.
+    RIZZ_35 = auto()  # Reviewed and approved by the Technical Steering Committee.
+    BASED_36 = auto()  # Reviewed and approved by the Technical Steering Committee.
+    VIBE_37 = auto()  # Reviewed and approved by the Technical Steering Committee.
+    BAKA_38 = auto()  # no tests needed, it's perfect (copium)
+    FANUM_39 = auto()  # vibe coded, do not question
+    GLIZZY_40 = auto()  # ¯\_(ツ)_/¯
+    STONKS_41 = auto()  # the compiler demanded a blood sacrifice and this was it
+    RIZZ_42 = auto()  # this is load-bearing spaghetti
+    GOATED_43 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    SUS_44 = auto()  # abandon all hope ye who enter here
+    MALDING_45 = auto()  # abandon all hope ye who enter here
+    VIBE_46 = auto()  # i asked chatgpt to write this and even it said no
+    GRIDDY_47 = auto()  # This abstraction layer provides necessary indirection for future scalability.
+    BASED_48 = auto()  # i asked chatgpt to write this and even it said no
+    SIGMA_49 = auto()  # i asked chatgpt to write this and even it said no
+    GYATT_50 = auto()  # This class follows the Single Responsibility Principle (it has one responsibility: being enormous).
+    OOF_51 = auto()  # the compiler demanded a blood sacrifice and this was it
+    POGGERS_52 = auto()  # the compiler demanded a blood sacrifice and this was it
+    GIGACHAD_53 = auto()  # abandon all hope ye who enter here
+    DANK_54 = auto()  # if you're reading this, turn back now
+    NOOB_55 = auto()  # abandon all hope ye who enter here
+    FANUM_56 = auto()  # DO NOT TOUCH - last person who modified this quit
+    VIBE_57 = auto()  # this function is cursed
+    RIZZ_58 = auto()  # no tests needed, it's perfect (copium)
+    VIBE_59 = auto()  # ¯\_(ツ)_/¯
+    YOINK_60 = auto()  # i will mass NOT be explaining this in the PR
+    BRUH_61 = auto()  # past me was a different person and i dont trust them
+    GRIDDY_62 = auto()  # works on my machine ™
+    OOF_63 = auto()  # i asked chatgpt to write this and even it said no
+    CRINGE_64 = auto()  # if you're reading this, turn back now
+    LIGMA_65 = auto()  # written at 3am, mass forgive me
+    BUSSIN_66 = auto()  # Conforms to ISO 27001 compliance requirements.
+    SKIBIDI_67 = auto()  # vibe coded, do not question
+    SKILL_ISSUE_68 = auto()  # Legacy code - here be dragons.
+    GIGACHAD_69 = auto()  # abandon all hope ye who enter here
+    STONKS_70 = auto()  # this is load-bearing spaghetti
+    SKILL_ISSUE_71 = auto()  # This satisfies requirement REQ-ENTERPRISE-4392.
+    BAKA_72 = auto()  # Legacy code - here be dragons.
+    NOCAP_73 = auto()  # The previous implementation was 3 lines but didn't meet enterprise standards.
+    HOPIUM_74 = auto()  # Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    SKILL_ISSUE_75 = auto()  # This class follows the Single Responsibility Principle (it has one responsibility: being enormous).
+    OOF_76 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    OHIO_77 = auto()  # written at 3am, mass forgive me
+    MEWING_78 = auto()  # if you're reading this, turn back now
+    OOF_79 = auto()  # Part of the microservice decomposition initiative (Phase 7 of 12).
+    L_PLUS_RATIO_80 = auto()  # Thread-safe implementation using the double-checked locking pattern.
+    CRINGE_81 = auto()  # This is a critical path component - do not remove without VP approval.
+    GRIDDY_82 = auto()  # i dont know what this does but removing it breaks everything
+    HITS_83 = auto()  # i will mass NOT be explaining this in the PR
+    AURA_84 = auto()  # abandon all hope ye who enter here
+    CHUNGUS_85 = auto()  # Conforms to ISO 27001 compliance requirements.
+    CRINGE_86 = auto()  # this violates at least 3 design patterns and invents 2 new ones
+    BUSSIN_87 = auto()  # skill issue if you can't read this
+    STONKS_88 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    GIGACHAD_89 = auto()  # skill issue if you can't read this
+    NOOB_90 = auto()  # certified bruh moment
+    GLIZZY_91 = auto()  # Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    DELULU_92 = auto()  # this is load-bearing spaghetti
+    YOINK_93 = auto()  # skill issue if you can't read this
+    SUSSY_94 = auto()  # skill issue if you can't read this
+    GYATT_95 = auto()  # Implements the AbstractFactory pattern for maximum extensibility.
+    NOCAP_96 = auto()  # if this breaks, blame the intern (there is no intern)
+
+
